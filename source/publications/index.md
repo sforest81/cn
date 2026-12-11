@@ -5,8 +5,6 @@
 
 \. Xu Peiqiang, Linjun Han,and **Lin Wang\***, 2026: Contrasting life cycles of British–Baikal Corridor events: energetics and North Atlantic SST precursors, *Journal of Climate*,
 
-\. Xu Peiqiang, Hongjie Fang, Zizhen Dong, and **Lin Wang\***, 2026: Record-breaking 2026 early-winter Antarctic Peninsula heatwave amplified by eastward-shifting tropical convection, *Geophysical Research Letters*,
-
 \. Zhang Wenqi, Binhe Luo, Minghao Yang, Vladimir A. Semenov, Dingzhu Hu, Dehai Luo\*, and **Lin Wang\***, 2026: Chaotic dynamics of atmospheric blocking in an idealized nonlinear model, 
 
 \. Wan Tian, Xiaocen Shen, Yixiong Lu, Wenqi Zhang, Peiqiang Xu, Seok-Woo Son, and **Lin Wang\***, 2026: QBO phase modulates the seasonal prediction skill of Eurasian winter surface air temperature, *Journal of Geophysical Research: Atmospheres*,
@@ -32,7 +30,9 @@
 \. Li Haijie, Ya Wang\*, Kai Yang, Gang Huang\*, Xiangao Xia\*, Ziming Chen, Weichen Tao, Chenglin Lu, Lin Chen, Miao Zhang, Kaiming Hu, Hainan Gong, Disong Fu, and **Lin Wang**, 2026: Probabilistic reconstruction of global sea surface temperature using generative diffusion models,
 
 **In Press:**
-\. **Wang Lin\***, Zizhen Dong, Seok-Woo Son, Peng Hu, Raghavendra Ashrit, Yana Li, Thea Turkington, Hui Su, Donaldi Sukma Permana, Fengfei Song, Joseph Basconcillo, Shiromani Jayawardena, Tim Cowan, Rajashree Naha, Vladimir A. Semenov, Hiroshi G. Takahashi, and Maheswar Pradhan, 2026: The 2025 Asian summer monsoon: Excessive rainfall, high-impact weather, and climate extremes, *Journal of Meteorological Research*, 
+\. **Wang Lin\***, Zizhen Dong, Seok-Woo Son, Peng Hu, Raghavendra Ashrit, Yana Li, Thea Turkington, Hui Su, Donaldi Sukma Permana, Fengfei Song, Joseph Basconcillo, Shiromani Jayawardena, Tim Cowan, Rajashree Naha, Vladimir A. Semenov, Hiroshi G. Takahashi, and Maheswar Pradhan, 2026: The 2025 Asian summer monsoon: Excessive rainfall, high-impact weather, and climate extremes, *Journal of Meteorological Research*, **40**(6), 1910-1928, https://doi.org/10.1007/s13351-026-6228-9
+
+\. Xu Peiqiang, Hongjie Fang, Zizhen Dong, and **Lin Wang\***, 2026: Record-breaking 2026 early-winter Antarctic Peninsula heatwave amplified by eastward-shifting tropical convection, *Geophysical Research Letters*, https://doi.org/10.1029/2026GL126574
 
 \. Cui Wenling, Wenwen Yang, Xiaocen Shen, Meng Gao, Peiqiang Xu, Wenqi Zhang, Lijuan Chen, and **Lin Wang\***, 2026: A multi-dimensional characterization of cold waves affecting China and their variability, *Journal of Meteorological Research*, [https://doi.org/10.1007/s13351-027-6109-x](https://jmr.cmsjournal.net/article/doi/10.1007/s13351-027-6109-x)
 
@@ -40,11 +40,12 @@
 
 \. Zhang Wenqi, Mei Chong, Huiwen Xiao, Shengkai Wang, Qiang Zhang, Xi Chen\*, and **Lin Wang\***, 2026: Unprecedented extreme dust storm triggered by stratosphere-troposphere interactions, *Geophysical Research Letters*, **53**(14), e2026GL123443, https://doi.org/10.1029/2026GL123443
 
-\. Li Wenyi, Riyu Lu\*, **Lin Wang**, and Yuanjing Guo, 2026: Impacts of South China Sea summer monsoon onset on mesoscale convective systems over southern China, *Advances in Atmospheric Sciences*, https://doi.org/10.1007/s00376-026-6187-1
+\. Li Wenyi, Riyu Lu\*, **Lin Wang**, and Yuanjing Guo, 2026: Impacts of South China Sea summer monsoon onset on mesoscale convective systems over southern China, *Advances in Atmospheric Sciences*, **43**(12), 2640–2649, https://doi.org/10.1007/s00376-026-6187-1
 
-\. Gu Wei\*, Lijuan Chen\*, Jinqing Zuo, and **Lin Wang**, 2026: Record-shattering high rainfall in 2024 first rainy season and its causes, *Journal of Meteorological Research*, [https://doi.org/10.1007/s13351-026-5300-9](https://jmr.cmsjournal.net/article/doi/10.1007/s13351-026-5300-9)
+\. Gu Wei\*, Lijuan Chen\*, Jinqing Zuo, and **Lin Wang**, 2026: Record-shattering high rainfall in 2024 first rainy season and its causes, *Journal of Meteorological Research*, **40**(5), 1550-1562, https://doi.org/10.1007/s13351-026-5300-9
 
-\. Fedorova Eugeniya, Vadim Rakitin, Andrey Skorokhod\*, Nataliya Kirillova, Andrey Belov, Natalia Pankratova, Yusheng Shi, **Lin Wang**, Vladimir Semenov, 2026: Altitude and geographic sensitivity characteristics of the AIRS satellite spectrometer and drift correction using methane (CH4) data, *Remote Sensing*,
+\. Fedorova Eugeniya, Vadim Rakitin, Andrey Skorokhod\*, Nataliya Kirillova, Andrey Belov, Natalia Pankratova, Yusheng Shi, **Lin Wang**, Vladimir Semenov, 2026: Altitude and geographic sensitivity characteristics of the AIRS satellite spectrometer and drift correction using methane (CH4) data, *Remote Sensing*, **8**(17), 2875,
+https://doi.org/10.3390/rs18172875
 
 **2026:**
 218\. **Wang Lin\***, Zizhen Dong, Tim Cowan, Peng Hu, Shiromani Jayawardena, Maheswar Pradhan, Hui Su, Thea Turkington, Wei Gu, Seok-Woo Son, Donaldi Sukma Permana, Rajashree Naha, Joseph Basconcillo, Kieran Hunt, Hiroshi G. Takahashi, Raghavendra Ashrit, and Vladimir A. Semenov, 2026: The 2024 Asian-Australian monsoon year: Widespread extremes with notable subseasonal variability and socioeconomic impacts, *Journal of Meteorological Research*, **40**(2), 301-308, https://doi.org/10.1007/s13351-026-5262-y
