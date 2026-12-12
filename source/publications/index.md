@@ -42,7 +42,7 @@
 
 \. Gu Wei\*, Lijuan Chen\*, Jinqing Zuo, and **Lin Wang**, 2026: Record-shattering high rainfall in 2024 first rainy season and its causes, *Journal of Meteorological Research*, **40**(5), 1550-1562, https://doi.org/10.1007/s13351-026-5300-9
 
-\. Wang Fan, Yves Balkanski, Jiangfeng Wei, Zhicong Yin, Haishan Chen, **Lin Wang**, Yihui Ding, Gregory R. Carmichael, Michael B. McElroy, Meng Gao\*, 2026: West Asian dust’s strong impact facilitates early warning of South Asian monsoon precipitation, *Science China Earth Sciences*,
+\. Gao Meng\*, Fan Wang, Yves Balkanski, Jiangfeng Wei, Zhicong Yin, Haishan Chen, **Lin Wang**, Yihui Ding, Gregory R. Carmichael, Michael B. McElroy, 2026: West Asian dust’s strong impact facilitates early warning of South Asian monsoon precipitation, *Science China Earth Sciences*,
 
 \. Fedorova Eugeniya, Vadim Rakitin, Andrey Skorokhod\*, Nataliya Kirillova, Andrey Belov, Natalia Pankratova, Yusheng Shi, **Lin Wang**, Vladimir Semenov, 2026: Altitude and geographic sensitivity characteristics of the AIRS satellite spectrometer and drift correction using methane (CH4) data, *Remote Sensing*, **8**(17), 2875,
 https://doi.org/10.3390/rs18172875
